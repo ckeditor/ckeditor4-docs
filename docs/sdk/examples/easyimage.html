@@ -20,7 +20,6 @@ For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-oss-license
 	<script src="assets/simplesample.js"></script>
 	<script src="assets/beautify-html.js"></script>
 	<script src="assets/sample.js"></script>
-	<script src="assets/easyimage/optimizations.js"></script>
 	<!--[if lt IE 9]>
 	<script src="assets/html5shiv.min.js"></script>
 	<![endif]-->
@@ -33,7 +32,6 @@ For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-oss-license
 		<nav class="sdk-sidebar">
 		</nav>
 		<section class="sdk-contents">
-			<script src="assets/easyimage/optimizations.js"></script>
 			<style>
 				.sdk-row {
 					display: table;
@@ -56,69 +54,6 @@ For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-oss-license
 				}
 				.ei-placeholder {
 					opacity: .4;
-				}
-
-				.sdk-col .ei-optimization {
-					display: table;
-					border-collapse: collapse;
-					table-layout: fixed;
-					border: 1px #000 solid;
-					min-width: 500px;
-					font-family: Arial;
-					margin-top: 1.2em;
-				}
-
-				.ei-optimization caption {
-					display: table-caption;
-					text-align: -webkit-center;
-				}
-
-				.ei-optimization-head {
-					display: table-header-group;
-					vertical-align: middle;
-					border-color: inherit;
-					background: #ddd;
-					font-weight: bold;
-				}
-
-				.ei-optimization th {
-					font-weight: normal;
-				}
-
-				.ei-optimization tr {
-					display: table-row;
-					vertical-align: inherit;
-					border-color: inherit;
-				}
-
-				.ei-optimization td, .ei-optimization th {
-					padding: 6px;
-					border: 1px solid #AAAAAA;
-					font-size: 12px;
-					height: 26px;
-				}
-
-				.ei-optimization th[scope=col] {
-					font-weight: bold;
-				}
-
-				.ei-optimization-head th:first-child {
-					width: 40%;
-				}
-
-				.ei-optimization td {
-				padding-left: 20px;
-				}
-
-				.ei-optimization-body {
-					display: table-row-group;
-					vertical-align: middle;
-					border-color: inherit;
-				}
-
-				.ei-optimization-body tr:nth-child( odd ) {
-					background: #f5f5f5;
-					color: #000;
 				}
 			</style>
 
@@ -193,15 +128,6 @@ For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-oss-license
 
 				&lt;p&gt;We will go to Berlin and have a night's walk in the city that never sleeps! Make sure you subscribe to our newsletter!&lt;/p&gt;
 			</textarea>
-			<h2>Image Optimization</h2>
-			<p>
-				Easy Image guarantees that all images inserted into your content are responsive. With a single image upload, several optimized versions of the image are created after upload by <a href="https://ckeditor.com/ckeditor-cloud-services/">CKEditor Cloud Services</a>, for different sizes of displays. All this is transparent to the end user who uploaded the image. Rescaled and optimized images are delivered through a CDN.
-			</p>
-			<div id="optimizations">
-				<p>
-					<strong>Please upload some image to the editor above to see the level of optimization for a number of popular device types.</strong>
-				</p>
-			</div>
 
 			<p class="tip">
 				If you are looking for pixel-perfect image alignment with vertical and horizotal whitespace, configurable image border and file manager integration, try the default <a href="./image.html">Image</a> plugin. If you need more modern image support with features such as image captions, drag and drop positioning, click and drag resizing, image alignment (including centering) with inline styles or CSS classes and custom image styles, but without cloud storage support with optimized images and responsive markup, try <a href="./image2.html">Enhanced Image</a>.
@@ -303,10 +229,6 @@ For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-oss-license
 				} );
 
 				document.head.appendChild( metaElement );
-
-				CKEDITOR.once( 'instanceReady', function( evt ) {
-					setupOptimizationsCalculator( evt.editor, '#optimizations' );
-				} );
 			</script>
 
 		</section>
